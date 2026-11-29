@@ -27,15 +27,15 @@ cadastrar as notas dos alunos
 alterar notas já registradas
 calcular automaticamente a média final dos estudantes e verificar a situação final de cada aluno
 
-//Cada curso deverá possuir um único professor responsável.
+//---Cada curso deverá possuir um único professor responsável.
 
 *Os usuários administrativos:
 
-poderão cadastrar alunos, professores e cursos
+----poderão cadastrar alunos, professores e cursos
 visualizar informações relacionadas a essas entidades, bem como editar essas informações.
-Também poderão remover alunos, professores e cursos do sistema
-realizar matrículas de alunos em cursos
-consultar os alunos matriculados em cada curso ofertado. 
+---Também poderão remover alunos, professores e cursos do sistema
+---realizar matrículas de alunos em cursos
+---consultar os alunos matriculados em cada curso ofertado. 
 
 //O setor administrativo será responsável ainda pela criação das credenciais de acesso dos usuários.
 
