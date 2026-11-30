@@ -10,7 +10,7 @@ Desenvolvimento Mobile
 Inteligência Artificial para Negócios.
 
 *controle de usuários: 
-cursos, matrículas e notas dos alunos, além de oferecer diferentes níveis de acesso de acordo com o perfil de cada usuário autenticado.
+--cursos, matrículas e notas dos alunos, além de oferecer diferentes níveis de acesso de acordo com o perfil de cada usuário autenticado.
 
 *Os alunos poderão: 
 visualizar os cursos nos quais estão matriculados
@@ -35,16 +35,16 @@ calcular automaticamente a média final dos estudantes e verificar a situação 
 visualizar informações relacionadas a essas entidades, bem como editar essas informações.
 ---Também poderão remover alunos, professores e cursos do sistema
 ---realizar matrículas de alunos em cursos
----consultar os alunos matriculados em cada curso ofertado. 
+-consultar os alunos matriculados em cada curso ofertado. 
 
 //O setor administrativo será responsável ainda pela criação das credenciais de acesso dos usuários.
 
 *Cada curso ofertado pela Fourth Weather Educacional:
 deverá possuir informações como 
-nome
-descrição
-carga horária
-professor responsável
+---nome
+---descrição
+---carga horária
+---professor responsável
 lista de alunos matriculados.
 
 Um mesmo curso poderá possuir vários alunos matriculados, e um aluno poderá participar de vários cursos diferentes simultaneamente, desde que não haja choque de horários.
