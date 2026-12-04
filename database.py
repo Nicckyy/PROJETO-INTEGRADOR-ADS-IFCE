@@ -187,14 +187,6 @@ def listar_cursos():
     conn.close()
     return cursos
 
-def listar_meuscursos():
-    conn = conectar()
-    cursor = conn.cursor()
-    cursor.execute("SELECT id, nome, carga_horaria, professor_id FROM cursos")
-    cursos = cursor.fetchall()
-    conn.close()
-    return cursos
-
 def cadastrar_curso(nome, carga_horaria, professor_id, segAB, segDC, terAB, terDC, quaAB, quaDC, quiAB, quiDC, sexAB, sexDC):
     conn = conectar()
     try:
